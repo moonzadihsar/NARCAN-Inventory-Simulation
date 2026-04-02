@@ -1,4 +1,4 @@
-# Fair and Efficient Naloxone Allocation Using Inventory Optimization and Reinforcement Learning
+# Inventory (Replenishment and Transshipment) Modeling For Naloxone
 
 This repository presents a healthcare operations project on naloxone distribution across multiple facilities under uncertain demand. The project develops and evaluates replenishment and lateral transshipment policies using simulation and reinforcement learning, with the goal of improving service levels and reducing unmet demand in a life-critical setting.
 
